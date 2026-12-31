@@ -4,8 +4,6 @@ description: Personal blog and notes.
 url: https://thoaikhmt.github.io
 baseurl: ""
 
-logo: /assets/img/avatar.jpg
-
 permalink: /:slug.html
 
 theme: jekyll-theme-minimal
