@@ -4,7 +4,7 @@
 @import "jekyll-theme-minimal";
 
 body {
-  padding: 20px 24px 20px 14px;
+  padding: 20px 24px 20px 20px;
 }
 
 .wrapper {
@@ -14,10 +14,10 @@ body {
 }
 
 header {
-  width: 170px;
+  width: 220px;
   float: none;
   position: fixed;
-  left: 14px;
+  left: 20px;
   top: 20px;
   font-size: 1rem;
 }
@@ -33,7 +33,7 @@ section {
   float: none;
   width: auto;
   max-width: 900px;
-  margin-left: 210px;
+  margin-left: 260px;
   font-size: 1rem;
   line-height: 1.6;
 }
@@ -44,8 +44,8 @@ h3 { font-size: 1.15em; }
 h4, h5, h6 { font-size: 1em; }
 
 footer {
-  width: 170px;
-  left: 14px;
+  width: 220px;
+  left: 20px;
   bottom: 20px;
   font-size: 1rem;
 }
