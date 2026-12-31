@@ -4,19 +4,13 @@ description: Personal blog and notes.
 url: https://thoaikhmt.github.io
 baseurl: ""
 
+logo: /assets/img/avatar.jpg
+
 permalink: /:slug.html
 
-theme: no-style-please
+theme: jekyll-theme-minimal
 
-theme_config:
-  appearance: "auto" # light, dark, or auto
-  back_home_text: ".."
-  date_format: "%Y-%m-%d"
-  show_description: false
-  lowercase_titles: false
-
-sass:
-  style: compressed
+show_downloads: false
 
 plugins:
   - jekyll-feed
