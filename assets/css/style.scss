@@ -124,13 +124,6 @@ h2 { font-size: 1.3em; }
 h3 { font-size: 1.15em; }
 h4, h5, h6 { font-size: 1em; }
 
-footer {
-  width: 220px;
-  left: 20px;
-  bottom: 20px;
-  font-size: 1rem;
-}
-
 @media print, screen and (max-width: 960px) {
   body {
     padding: 20px;
@@ -154,10 +147,4 @@ footer {
     width: auto;
   }
 
-  footer {
-    position: static;
-    width: auto;
-    left: auto;
-    bottom: auto;
-  }
 }
