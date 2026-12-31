@@ -1,0 +1,23 @@
+title: Thoai's Blog
+author: Thoai
+description: Personal blog and notes.
+url: https://thoaikhmt.github.io
+baseurl: ""
+
+permalink: /:slug.html
+
+theme: no-style-please
+
+theme_config:
+  appearance: "auto" # light, dark, or auto
+  back_home_text: ".."
+  date_format: "%Y-%m-%d"
+  show_description: false
+  lowercase_titles: false
+
+sass:
+  style: compressed
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
