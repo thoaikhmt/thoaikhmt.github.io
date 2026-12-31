@@ -1,0 +1,82 @@
+---
+---
+
+@import "jekyll-theme-minimal";
+
+body {
+  padding: 20px 24px 20px 14px;
+}
+
+.wrapper {
+  width: auto;
+  max-width: none;
+  margin: 0;
+}
+
+header {
+  width: 170px;
+  float: none;
+  position: fixed;
+  left: 14px;
+  top: 20px;
+  font-size: 1rem;
+}
+
+header img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+section {
+  float: none;
+  width: auto;
+  max-width: 900px;
+  margin-left: 210px;
+  font-size: 2rem;
+  line-height: 1.45;
+}
+
+h1 { font-size: 1.6em; }
+h2 { font-size: 1.3em; }
+h3 { font-size: 1.15em; }
+h4, h5, h6 { font-size: 1em; }
+
+footer {
+  width: 170px;
+  left: 14px;
+  bottom: 20px;
+  font-size: 1rem;
+}
+
+@media print, screen and (max-width: 960px) {
+  body {
+    padding: 20px;
+  }
+
+  header {
+    position: static;
+    width: auto;
+    left: auto;
+    top: auto;
+    padding-right: 0;
+  }
+
+  header img {
+    width: 72px;
+    height: 72px;
+  }
+
+  section {
+    margin-left: 0;
+    width: auto;
+  }
+
+  footer {
+    position: static;
+    width: auto;
+    left: auto;
+    bottom: auto;
+  }
+}
