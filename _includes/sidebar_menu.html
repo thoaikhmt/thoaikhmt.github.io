@@ -1,0 +1,53 @@
+<ul class="tree">
+  {%- for item in include.collection -%}
+    {%- assign has_children = false -%}
+    {%- if item.post_list or item.entries -%}
+      {%- assign has_children = true -%}
+    {%- endif -%}
+    <li class="tree-item{% if has_children %} tree-folder{% endif %}">
+      {%- if has_children -%}
+        <span class="tree-label">
+          <span class="tree-icon">▾</span>
+          {%- if item.url -%}
+            <a href="{{ item.url }}">{{ item.title }}</a>
+          {%- else -%}
+            <span class="tree-text">{{ item.title }}</span>
+          {%- endif -%}
+        </span>
+      {%- else -%}
+        <span class="tree-label">
+          <span class="tree-icon file-icon">·</span>
+          {%- if item.url -%}
+            <a href="{{ item.url }}">{{ item.title }}</a>
+          {%- else -%}
+            <span class="tree-text">{{ item.title }}</span>
+          {%- endif -%}
+        </span>
+      {%- endif -%}
+
+      {%- if item.post_list -%}
+        <ul class="tree-children">
+          {%- if item.post_list.category -%}
+            {%- assign posts = site.categories[item.post_list.category] -%}
+          {%- else -%}
+            {%- assign posts = site.posts -%}
+          {%- endif -%}
+          {%- for post in posts -%}
+            <li class="tree-item">
+              <span class="tree-label">
+                <span class="tree-icon file-icon">·</span>
+                <a href="{{ post.url | relative_url }}">{{ post.slug }}.md</a>
+              </span>
+            </li>
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
+
+      {%- if item.entries -%}
+        <ul class="tree-children">
+          {%- include sidebar_menu.html collection=item.entries -%}
+        </ul>
+      {%- endif -%}
+    </li>
+  {%- endfor -%}
+</ul>
