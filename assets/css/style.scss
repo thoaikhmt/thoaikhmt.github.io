@@ -19,6 +19,8 @@ header {
   height: calc(100vh - 40px);
   box-sizing: border-box;
   padding-right: 20px;
+  padding-bottom: 60px;
+  overflow-y: auto;
   border-right: 1px solid #e0e0e0;
   float: none;
   position: fixed;
@@ -49,6 +51,72 @@ header img {
 .sidebar-nav a {
   display: block;
   padding: 3px 0;
+}
+
+.sidebar-posts-block {
+  margin: 16px 0;
+  padding-top: 14px;
+  border-top: 1px solid #e0e0e0;
+  font-size: 1rem;
+}
+
+.post-search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 8px;
+  border: 1px solid #d0d0d0;
+  border-radius: 3px;
+  font: inherit;
+  font-size: 0.9rem;
+  background: #fff;
+  color: #333;
+}
+
+.post-search:focus {
+  outline: none;
+  border-color: #267CB9;
+}
+
+.sidebar-heading {
+  margin: 12px 0 6px;
+  font-weight: bold;
+  color: #393939;
+}
+
+.sidebar-posts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.sidebar-posts li {
+  margin: 0 0 6px;
+}
+
+.sidebar-posts a {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.post-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 32px 0 12px;
+  padding-top: 16px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.post-nav a {
+  max-width: 48%;
+}
+
+.post-nav-next {
+  margin-left: auto;
+  text-align: right;
 }
 
 section {

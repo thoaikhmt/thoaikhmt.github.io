@@ -30,6 +30,16 @@
           <a href="https://github.com/thoaikhmt">GitHub</a>
         </nav>
 
+        <div class="sidebar-posts-block">
+          <input type="search" id="post-search" class="post-search" placeholder="Search posts..." aria-label="Search posts" />
+          <p class="sidebar-heading">Posts</p>
+          <ul class="sidebar-posts">
+            {% for post in site.posts %}
+            <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+
         {% if site.github.is_project_page %}
         <p class="view"><a href="{{ site.github.repository_url }}">View the Project on GitHub <small>{{ site.github.repository_nwo }}</small></a></p>
         {% endif %}
@@ -59,5 +69,18 @@
       </footer>
     </div>
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
+    <script>
+      (function () {
+        var input = document.getElementById("post-search");
+        if (!input) return;
+        var items = document.querySelectorAll(".sidebar-posts li");
+        input.addEventListener("input", function () {
+          var query = input.value.trim().toLowerCase();
+          items.forEach(function (item) {
+            item.style.display = item.textContent.toLowerCase().indexOf(query) !== -1 ? "" : "none";
+          });
+        });
+      })();
+    </script>
   </body>
 </html>
